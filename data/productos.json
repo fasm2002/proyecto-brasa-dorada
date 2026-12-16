@@ -1,0 +1,150 @@
+{
+  "delivery": [
+    {
+      "distrito": "Comas",
+      "costo": 5.0
+    },
+    {
+      "distrito": "Los Olivos",
+      "costo": 5.0
+    },
+    {
+      "distrito": "Independencia",
+      "costo": 7.0
+    },
+    {
+      "distrito": "San Martín de Porres",
+      "costo": 8.0
+    },
+    {
+      "distrito": "Carabayllo",
+      "costo": 8.5
+    },
+    {
+      "distrito": "Puente Piedra",
+      "costo": 10.0
+    }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "1/4 de pollo con papas y ensalada",
+      "categoria": "Pollos a la brasa",
+      "precio": 18.0,
+      "descripcion": "Jugoso cuarto de pollo a la brasa marinado con especias peruanas, acompañado de papas fritas crocantes, ensalada fresca y cremas de la casa.",
+      "alt": "Imagen de un cuarto de pollo a la brasa con papas fritas y ensalada fresca",
+      "imagen": "img/pollo-cuarto.webp",
+      "destacado": true
+    },
+    {
+      "id": 2,
+      "nombre": "1/2 pollo con papas y ensalada",
+      "categoria": "Pollos a la brasa",
+      "precio": 34.0,
+      "descripcion": "Medio pollo a la brasa dorado al carbón, servido con abundante porción de papas fritas peruanas, ensalada clásica y ají pollero.",
+      "alt": "Imagen de medio pollo a la brasa dorado con papas fritas y cremas",
+      "imagen": "img/pollo-medio.webp",
+      "destacado": false
+    },
+    {
+      "id": 3,
+      "nombre": "Pollo entero con papas y ensalada",
+      "categoria": "Pollos a la brasa",
+      "precio": 64.0,
+      "descripcion": "Pollo entero a la brasa recién salido del horno de carbón, con fuente de papas fritas, ensalada familiar y todas nuestras cremas.",
+      "alt": "Imagen de un pollo entero a la brasa con fuente de papas y ensalada",
+      "imagen": "img/pollo-entero.webp",
+      "destacado": true
+    },
+    {
+      "id": 4,
+      "nombre": "Anticuchos (2 palitos)",
+      "categoria": "Parrillas y criollos",
+      "precio": 20.0,
+      "descripcion": "Dos palitos de corazón de res macerados en ají panca y chicha de jora, acompañados de papas doradas, choclo sancochado y ají.",
+      "alt": "Imagen de dos palitos de anticuchos a la parrilla con choclo y papa dorada",
+      "imagen": "img/anticuchos.webp",
+      "destacado": false
+    },
+    {
+      "id": 5,
+      "nombre": "Salchipapa clásica",
+      "categoria": "Parrillas y criollos",
+      "precio": 14.0,
+      "descripcion": "Generosa porción de papas fritas doradas mezcladas con rodajas de hot dog frankfurter a la plancha y variedad de cremas.",
+      "alt": "Imagen de salchipapa clásica con papas fritas y salchichas en rodajas",
+      "imagen": "img/salchipapa.webp",
+      "destacado": false
+    },
+    {
+      "id": 6,
+      "nombre": "Lomo saltado",
+      "categoria": "Parrillas y criollos",
+      "precio": 24.0,
+      "descripcion": "Trozos de lomo fino flameados al wok con cebolla roja, tomate, sillao y vinagre tinto, servido con papas fritas y arroz blanco.",
+      "alt": "Imagen de plato de lomo saltado con papas fritas y arroz blanco",
+      "imagen": "img/lomo-saltado.webp",
+      "destacado": true
+    },
+    {
+      "id": 7,
+      "nombre": "Combo familiar",
+      "categoria": "Combos familiares",
+      "precio": 74.0,
+      "descripcion": "Ideal para compartir en familia: 1 pollo entero a la brasa, papas fritas familiares, ensalada fresca, cremas y gaseosa de 1,5 L.",
+      "alt": "Imagen del combo familiar con pollo entero, papas, ensalada y gaseosa",
+      "imagen": "img/combo-familiar.webp",
+      "destacado": true
+    },
+    {
+      "id": 8,
+      "nombre": "Combo pareja",
+      "categoria": "Combos familiares",
+      "precio": 48.0,
+      "descripcion": "Medio pollo a la brasa acompañado de dos palitos de anticuchos, papas fritas, ensalada clásica, cremas y dos vasos de chicha morada.",
+      "alt": "Imagen del combo pareja con medio pollo, anticuchos y bebidas",
+      "imagen": "img/combo-pareja.webp",
+      "destacado": false
+    },
+    {
+      "id": 9,
+      "nombre": "Combo estudiante",
+      "categoria": "Combos familiares",
+      "precio": 15.0,
+      "descripcion": "Opción rápida y económica de mediodía: 1/8 de pollo a la brasa, porción personal de papas fritas, ensalada y vaso de chicha.",
+      "alt": "Imagen del combo estudiante con presa de pollo, papas y vaso de chicha",
+      "imagen": "img/combo-estudiante.webp",
+      "destacado": false
+    },
+    {
+      "id": 10,
+      "nombre": "Chicha morada (jarra 1 L)",
+      "categoria": "Bebidas y extras",
+      "precio": 12.0,
+      "descripcion": "Refrescante chicha morada artesanal preparada con maíz morado seleccionado, piña, manzana, canela, clavo y toque de limón.",
+      "alt": "Imagen de una jarra de chicha morada peruana con rodajas de limón",
+      "imagen": "img/chicha-morada.webp",
+      "destacado": false
+    },
+    {
+      "id": 11,
+      "nombre": "Gaseosa 1,5 L",
+      "categoria": "Bebidas y extras",
+      "precio": 9.0,
+      "descripcion": "Botella familiar de gaseosa helada de 1,5 litros (Inca Kola o Coca-Cola según disponibilidad al confirmar el pedido).",
+      "alt": "Imagen de botella de gaseosa familiar de 1,5 litros",
+      "imagen": "img/gaseosa.webp",
+      "destacado": false
+    },
+    {
+      "id": 12,
+      "nombre": "Porción extra de papas",
+      "categoria": "Bebidas y extras",
+      "precio": 8.0,
+      "descripcion": "Porción adicional de papas fritas peruanas doradas y crocantes por fuera, suaves por dentro, listas para acompañar tu pedido.",
+      "alt": "Imagen de una porción extra de papas fritas doradas",
+      "imagen": "img/papas-extra.webp",
+      "destacado": false
+    }
+  ]
+}
